@@ -1,0 +1,14 @@
+venv/
+.env
+*.db
+*.db-wal
+*.db-shm
+server.log
+uploads/
+__pycache__/
+.pytest_cache/
+
+# database backups (they hold real accounts and answers)
+*.db.bak*
+*.sqlite
+*.sqlite3

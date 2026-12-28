@@ -1,0 +1,17 @@
+node_modules
+dist
+.env
+
+# Python virtual environment at the project root
+.venv/
+
+# local env files (keys and passwords) in any folder
+.env.local
+.env.*.local
+
+# logs and editor/OS clutter
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
